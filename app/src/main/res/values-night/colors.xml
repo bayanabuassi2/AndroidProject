@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Colours used when dark mode is on. -->
+<resources>
+    <color name="primary">#7FCBA8</color>
+    <color name="background">#121212</color>
+    <color name="light_gray">#2C2C2C</color>
+    <color name="text_primary">#EEEEEE</color>
+    <color name="text_secondary">#AAAAAA</color>
+    <color name="error">#EF9A9A</color>
+
+    <color name="online">#A5D6A7</color>
+    <color name="pending">#FFB74D</color>
+    <color name="offline">#EF9A9A</color>
+</resources>

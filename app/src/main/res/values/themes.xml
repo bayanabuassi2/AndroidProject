@@ -1,0 +1,12 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- DayNight: values-night/colors.xml is used when dark mode is on. -->
+    <style name="Base.Theme.LostFound" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <!-- selected tab in the bottom navigation: a light green, not the default purple -->
+        <item name="colorSecondaryContainer">#D3E9DF</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <style name="Theme.LostFound" parent="Base.Theme.LostFound" />
+</resources>

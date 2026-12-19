@@ -1,0 +1,222 @@
+<resources>
+    <string name="app_name">Campus Lost &amp; Found</string>
+    <string name="app_logo">Campus Lost &amp; Found logo</string>
+
+    <!-- Welcome -->
+    <string name="welcome_intro">Report a lost or a found item on campus, search the reports and claim what is yours. The administrator approves reports and confirms the owner.</string>
+    <string name="connect">Connect</string>
+    <string name="continue_offline">Continue Offline</string>
+    <string name="continue_text">Continue</string>
+
+    <!-- Login and registration -->
+    <string name="login_title">Welcome back</string>
+    <string name="login_subtitle">Log in with your university email</string>
+    <string name="login">Log in</string>
+    <string name="remember_me">Remember me (email only)</string>
+    <string name="no_account">No account yet?</string>
+    <string name="register">Create one</string>
+    <string name="create_account">Create account</string>
+    <string name="register_subtitle">Use your Birzeit email and student number. Your password is stored only as a secure hash.</string>
+    <string name="account_created">Account created. Enter your password to log in.</string>
+    <string name="label_email">Email</string>
+    <string name="label_university_email">University email</string>
+    <string name="hint_email">1220000@student.birzeit.edu</string>
+    <string name="label_password">Password</string>
+    <string name="label_confirm_password">Confirm password</string>
+    <string name="password_rule">At least 8 characters, with an upper-case letter, a lower-case letter and a digit.</string>
+    <string name="label_first_name">First name</string>
+    <string name="label_last_name">Last name</string>
+    <string name="label_student_number">Student number</string>
+    <string name="hint_student_number">7 digits, e.g. 1220000</string>
+    <string name="label_department">College / department</string>
+    <string name="label_phone">Phone number</string>
+    <string name="hint_phone">05XXXXXXXX</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_browse">Browse</string>
+    <string name="nav_activity">Activity</string>
+    <string name="nav_alerts">Alerts</string>
+    <string name="nav_profile">Profile</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_reports">Reports</string>
+    <string name="nav_claims">Claims</string>
+    <string name="nav_manage">Manage</string>
+    <string name="title_browse">Browse reports</string>
+    <string name="title_notifications">Notifications</string>
+    <string name="title_profile">Profile</string>
+    <string name="title_admin">Administrator</string>
+    <string name="title_all_reports">All reports</string>
+    <string name="title_review_claims">Claims</string>
+    <string name="title_manage">Manage</string>
+    <string name="title_new_report">Report an item</string>
+    <string name="title_edit_report">Edit report</string>
+    <string name="title_claim">Claim this item</string>
+    <string name="title_review_claim">Review claim</string>
+    <string name="back">Back</string>
+
+    <!-- Connection indicator -->
+    <string name="offline">Offline</string>
+    <string name="synced">Synced</string>
+    <string name="syncing">Syncing…</string>
+    <string name="server_unknown">Not synced</string>
+    <string name="pending_sync">Pending Sync</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_subtitle">Here is what is happening with your items.</string>
+    <string name="zero">0</string>
+    <string name="stat_active_lost">Active lost reports</string>
+    <string name="stat_my_found">Found reports</string>
+    <string name="stat_pending_claims">Pending claims</string>
+    <string name="quick_actions">Quick actions</string>
+    <string name="report_lost">Report Lost</string>
+    <string name="report_found">Report Found</string>
+    <string name="browse_items">Browse</string>
+    <string name="my_activity">My Activity</string>
+    <string name="recently_updated">Recently updated</string>
+
+    <!-- Browse -->
+    <string name="search_hint">Search title or description</string>
+    <string name="filters">Filters</string>
+    <string name="all">All</string>
+    <string name="lost">Lost</string>
+    <string name="found">Found</string>
+    <string name="save_search">Save this search</string>
+    <string name="clear">Clear</string>
+
+    <!-- Report details -->
+    <string name="report_photo">Photo of the item</string>
+    <string name="save_to_favorites">Save to favorites</string>
+    <string name="submit_claim">Submit Claim</string>
+    <string name="edit">Edit</string>
+    <string name="withdraw">Withdraw</string>
+    <string name="admin_actions">Administrator actions</string>
+    <string name="approve">Approve</string>
+    <string name="reject">Reject</string>
+    <string name="mark_resolved">Mark Resolved</string>
+    <string name="close_report">Close</string>
+    <string name="claims_on_report">Claims on this report</string>
+    <string name="possible_matches">Possible matches</string>
+    <string name="match_note">A possible match is only a suggestion based on category, location, keywords and dates. Please verify the details yourself.</string>
+
+    <!-- Report form -->
+    <string name="i_lost_something">I lost something</string>
+    <string name="i_found_something">I found something</string>
+    <string name="label_item_title">Item title</string>
+    <string name="hint_item_title">e.g. Black leather wallet</string>
+    <string name="label_category">Category</string>
+    <string name="choose_category">Choose a category</string>
+    <string name="label_campus_location">Campus location</string>
+    <string name="choose_location">Choose a campus area</string>
+    <string name="label_date">Date</string>
+    <string name="label_date_lost">Date lost</string>
+    <string name="label_date_found">Date found</string>
+    <string name="label_time_optional">Time (optional)</string>
+    <string name="hint_time">Tap to set</string>
+    <string name="label_description">Description</string>
+    <string name="hint_description">Colour, brand, size and anything that helps to recognise it</string>
+    <string name="privacy_warning">Sensitive item: do not write ID numbers, card numbers, phone numbers or addresses. Keep one private detail for your claim instead.</string>
+    <string name="privacy_warning_text">Your text looks like it contains a number or an email address. Public reports must not show private information.</string>
+    <string name="label_contact_preference">How should the owner or finder reach you?</string>
+    <string name="contact_in_app">In the app (recommended)</string>
+    <string name="contact_phone">Phone, shared only after an approved claim</string>
+    <string name="contact_email">Email, shared only after an approved claim</string>
+    <string name="label_photo_optional">Photo (optional)</string>
+    <string name="no_photo_selected">No photo selected</string>
+    <string name="choose_photo">Choose photo</string>
+    <string name="remove">Remove</string>
+    <string name="submit_report">Submit report</string>
+    <string name="save_changes">Save changes</string>
+
+    <!-- Claims -->
+    <string name="claim_intro">Explain why this item is yours. The administrator compares your answer with the item before approving the claim.</string>
+    <string name="label_explanation">Explanation</string>
+    <string name="hint_explanation">When and where you lost it, what it looks like…</string>
+    <string name="label_private_detail">Private identifying detail</string>
+    <string name="hint_private_detail">Something only the owner knows (what is inside, a mark, the lock screen…)</string>
+    <string name="private_detail_note">This detail is never shown publicly. Only the administrator can see it.</string>
+    <string name="claim_submitted">Claim submitted</string>
+    <string name="claim_submitted_message">The administrator will review your claim. Follow its status in My Activity → My claims.</string>
+    <string name="done">Done</string>
+    <string name="report">Report</string>
+    <string name="tap_to_open_report">Open report</string>
+    <string name="claimant">Claimant</string>
+    <string name="private_admin_only">Visible to administrators only.</string>
+    <string name="decision">Decision</string>
+    <string name="hint_decision_note">Note for the student (required when rejecting)</string>
+    <string name="mark_under_review">Mark Under Review</string>
+    <string name="close_claim">Close claim</string>
+    <string name="item_recovered">Item recovered</string>
+    <string name="tab_open">Open</string>
+    <string name="claim_approved">Approved</string>
+    <string name="claim_rejected">Rejected</string>
+    <string name="claim_closed">Closed</string>
+
+    <!-- My activity -->
+    <string name="tab_my_reports">My reports</string>
+    <string name="tab_my_claims">My claims</string>
+    <string name="tab_favorites">Saved</string>
+    <string name="tab_saved_searches">Searches</string>
+    <string name="tab_history">History</string>
+
+
+    <!-- Profile -->
+    <string name="your_details">Your details</string>
+    <string name="save_profile">Save profile</string>
+    <string name="contact_us">Contact us</string>
+    <string name="call">Call</string>
+    <string name="map">Map</string>
+    <string name="email">Email</string>
+    <string name="campus_locations">Campus locations</string>
+    <string name="locations_info">These are the campus areas you can choose in reports and filters.</string>
+    <string name="app_settings">App</string>
+    <string name="dark_mode">Dark mode</string>
+    <string name="reports_by_category">Reports by category</string>
+    <string name="sync_status">Sync status</string>
+    <string name="logout">Log out</string>
+
+    <!-- Sync -->
+    <string name="sync_now">Sync Now</string>
+
+    <!-- Admin -->
+    <string name="admin_dashboard_subtitle">Overview of reports, claims and users.</string>
+    <string name="stat_total_reports">Total reports</string>
+    <string name="stat_pending_reports">Pending approval</string>
+    <string name="stat_open_claims">Open claims</string>
+    <string name="stat_resolved_items">Resolved items</string>
+    <string name="stat_registered_users">Registered students</string>
+    <string name="stat_lost_found">Lost / found</string>
+    <string name="manage_categories">Item categories</string>
+    <string name="manage_locations">Campus locations</string>
+    <string name="manage_users">Registered users</string>
+    <string name="audit_log">Audit log</string>
+    <string name="audit_info">Every administrator action is recorded here.</string>
+    <string name="users_info">Tap a student to deactivate the account. Reports and claims stay in the history.</string>
+    <string name="lookup_info">Tap an item to edit it or turn it off. Inactive items stay on old reports but cannot be chosen for new ones.</string>
+    <string name="add_category">Add category</string>
+    <string name="edit_category">Edit category</string>
+    <string name="add_location">Add location</string>
+    <string name="edit_location">Edit location</string>
+    <string name="label_name">Name</string>
+    <string name="label_area_description">Area description</string>
+    <string name="label_active">Active</string>
+
+    <!-- Common -->
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+
+    <string-array name="departments">
+        <item>Choose college / department</item>
+        <item>Faculty of Engineering &amp; Technology</item>
+        <item>Faculty of Science</item>
+        <item>Faculty of Arts</item>
+        <item>Faculty of Business &amp; Economics</item>
+        <item>Faculty of Law &amp; Public Administration</item>
+        <item>Faculty of Pharmacy, Nursing &amp; Health Professions</item>
+        <item>Faculty of Education</item>
+        <item>Faculty of Art, Music &amp; Design</item>
+        <item>Faculty of Graduate Studies</item>
+        <item>Lost &amp; Found Office</item>
+    </string-array>
+</resources>

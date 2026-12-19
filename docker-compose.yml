@@ -1,0 +1,32 @@
+name: lostfound
+
+services:
+  mysql:
+    image: mysql:8.4
+    environment:
+      MYSQL_DATABASE: lostfound
+      MYSQL_USER: lostfound
+      MYSQL_PASSWORD: lostfound
+      MYSQL_ROOT_PASSWORD: root
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql-data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost"]
+      interval: 5s
+      retries: 20
+
+  api:
+    build: ./server/api
+    depends_on:
+      mysql:
+        condition: service_healthy
+    environment:
+      # Inside Docker, MySQL is reached by its service name, not localhost
+      SPRING_DATASOURCE_URL: jdbc:mysql://mysql:3306/lostfound
+    ports:
+      - "8080:8080"
+
+volumes:
+  mysql-data:

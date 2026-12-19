@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Add / edit a category or a campus location (admin). -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingStart="24dp"
+    android:paddingTop="8dp"
+    android:paddingEnd="24dp">
+
+    <TextView
+        style="@style/LF.Label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/label_name" />
+
+    <EditText
+        android:id="@+id/editLookupName"
+        style="@style/LF.Input"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/label_name"
+        android:importantForAutofill="no"
+        android:inputType="textCapWords"
+        android:maxLength="60" />
+
+    <TextView
+        android:id="@+id/labelLookupDescription"
+        style="@style/LF.Label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/label_area_description" />
+
+    <EditText
+        android:id="@+id/editLookupDescription"
+        style="@style/LF.Input"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/label_area_description"
+        android:importantForAutofill="no"
+        android:inputType="textCapSentences"
+        android:maxLength="200" />
+
+    <CheckBox
+        android:id="@+id/checkLookupActive"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:checked="true"
+        android:text="@string/label_active" />
+</LinearLayout>

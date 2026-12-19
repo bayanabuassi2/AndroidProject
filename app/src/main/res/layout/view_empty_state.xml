@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Shown when a list is empty. -->
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/textEmptyMessage"
+    style="@style/LF.Body"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center"
+    android:paddingTop="32dp"
+    android:paddingBottom="32dp"
+    android:textColor="@color/text_secondary" />

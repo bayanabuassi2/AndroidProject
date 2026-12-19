@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="primary">#1E6B52</color>
+    <color name="button">#1E6B52</color>
+    <color name="background">#FFFFFF</color>
+    <color name="light_gray">#EEEEEE</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#666666</color>
+    <color name="error">#C62828</color>
+
+    <!-- connection indicator -->
+    <color name="online">#2E7D32</color>
+    <color name="pending">#EF6C00</color>
+    <color name="offline">#C62828</color>
+</resources>
