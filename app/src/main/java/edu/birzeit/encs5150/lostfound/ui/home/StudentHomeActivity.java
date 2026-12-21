@@ -1,50 +1,75 @@
 package edu.birzeit.encs5150.lostfound.ui.home;
 
-import android.os.Bundle;
-import android.view.View;
-import android.widget.Button;
-import android.widget.LinearLayout;
-
-import androidx.appcompat.app.AppCompatActivity;
+import androidx.fragment.app.Fragment;
 
 import edu.birzeit.encs5150.lostfound.R;
-import edu.birzeit.encs5150.lostfound.model.User;
-import edu.birzeit.encs5150.lostfound.ui.common.Guard;
-import edu.birzeit.encs5150.lostfound.ui.common.ListRows;
-import edu.birzeit.encs5150.lostfound.ui.common.UiUtils;
+import edu.birzeit.encs5150.lostfound.model.ReportFilter;
+import edu.birzeit.encs5150.lostfound.ui.notifications.NotificationsFragment;
+import edu.birzeit.encs5150.lostfound.ui.profile.ProfileFragment;
+import edu.birzeit.encs5150.lostfound.ui.reports.ReportListFragment;
 
-/**
- * PLACEHOLDER - not part of the original project.
- * It stands in for the real StudentHomeActivity (section 3 (Student Dashboard))
- * only so that the project can be built and run without it.
- */
-public class StudentHomeActivity extends AppCompatActivity {
+/** Student home: Home, Browse, My Activity, Alerts and Profile tabs. */
+public class StudentHomeActivity extends BaseHomeActivity {
 
-    public static final String EXTRA_OPEN_TAB = "open_tab";
     public static final String TAB_ALERTS = "alerts";
 
     @Override
-    protected void onCreate(Bundle savedInstanceState) {
-        super.onCreate(savedInstanceState);
-        User user = Guard.requireUser(this, false);
-        if (user == null) {
-            return;
-        }
-        setContentView(R.layout.activity_list_screen);
-        UiUtils.setupTopBar(this, "Student home");
-        LinearLayout container = findViewById(R.id.listContainer);
-        ListRows.addRow(container, user.getFirstName() + " " + user.getLastName(), user.getEmail(),
-                "Logged in as a student", null, null);
-        UiUtils.showEmpty(container, "The real home screen is in section 3 (Student Dashboard).");
-        Button logout = findViewById(R.id.buttonListAdd);
-        logout.setText(R.string.logout);
-        logout.setVisibility(View.VISIBLE);
-        logout.setOnClickListener(v -> Guard.logoutAndGoToLogin(this));
+    protected boolean isAdminScreen() {
+        return false;
     }
 
     @Override
-    protected void onResume() {
-        super.onResume();
-        Guard.requireUser(this, false);
+    protected int menuRes() {
+        return R.menu.menu_student_nav;
+    }
+
+    @Override
+    protected int firstTab() {
+        return R.id.nav_home;
+    }
+
+    @Override
+    protected int tabForExtra(String extra) {
+        return TAB_ALERTS.equals(extra) ? R.id.nav_alerts : 0;
+    }
+
+    @Override
+    protected Fragment createFragment(int tabId) {
+        if (tabId == R.id.nav_browse) {
+            ReportFilter filter = new ReportFilter();
+            filter.publicOnly = true;
+            return ReportListFragment.newInstance(filter, false);
+        } else if (tabId == R.id.nav_activity) {
+            return new MyActivityFragment();
+        } else if (tabId == R.id.nav_alerts) {
+            return new NotificationsFragment();
+        } else if (tabId == R.id.nav_profile) {
+            return new ProfileFragment();
+        }
+        return new DashboardFragment();
+    }
+
+    @Override
+    protected String titleFor(int tabId) {
+        if (tabId == R.id.nav_browse) {
+            return getString(R.string.title_browse);
+        } else if (tabId == R.id.nav_activity) {
+            return getString(R.string.my_activity);
+        } else if (tabId == R.id.nav_alerts) {
+            return getString(R.string.title_notifications);
+        } else if (tabId == R.id.nav_profile) {
+            return getString(R.string.title_profile);
+        }
+        return getString(R.string.app_name);
+    }
+
+    /** Opens the Browse tab with a given filter (a saved search, a dashboard shortcut, ...). */
+    @Override
+    public void openBrowse(ReportFilter filter) {
+        showTab(R.id.nav_browse, ReportListFragment.newInstance(filter, false));
+    }
+
+    public void openMyActivity() {
+        selectTab(R.id.nav_activity);
     }
 }
