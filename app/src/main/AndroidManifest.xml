@@ -69,6 +69,16 @@
         <activity
             android:name=".ui.reports.ReportDetailsActivity"
             android:exported="false" />
+
+        <activity
+            android:name=".ui.claims.ClaimFormActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".ui.claims.ClaimReviewActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
     </application>
 
 </manifest>
